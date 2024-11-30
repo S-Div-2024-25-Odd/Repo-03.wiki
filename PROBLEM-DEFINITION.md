@@ -8,7 +8,10 @@
 |  4    | Motor      | In an automata, a motor is used in a cam mechanism to provide the rotating power needed to drive the cam
 |  5    | Guide      | Is a bearing with a shaft and needle rollers that's used to guide a cam mechanism. The cam follower's main function is to follow the cam's shape and convert its rotating motion into linear
 
-FUNCTIONS, CONSTRAINS AND OBJECTIVES
+## **FUNCTIONS, CONSTRAINS AND OBJECTIVES**
+
+
+
 
 
 
