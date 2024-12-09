@@ -25,13 +25,28 @@ Builds brands: A creative design concept could start building the confidence nee
 
 ## **3D ASSEMBLY**
 
-![image](https://github.com/user-attachments/assets/75add099-5882-45ec-84ed-d47d18b7d515)
+![WhatsApp Image 2024-12-09 at 23 00 08_ba36cbe0](https://github.com/user-attachments/assets/fe8ac846-da6f-473c-a8d8-a9d8a9f91ca5)
+![WhatsApp Image 2024-12-09 at 23 00 11_5cbdd4c2](https://github.com/user-attachments/assets/131154b0-5c16-4135-9a17-c31baa11e3ca)
 
 ## **CAM**
 
 ![image](https://github.com/user-attachments/assets/60240030-2f29-4a61-93eb-bd59ff8922c4)
 
 ## **TAIL**
+
+### **SIDE WALLS**
+
+![WhatsApp Image 2024-12-09 at 23 08 51_e51b6507](https://github.com/user-attachments/assets/9a363a48-7b38-4957-813d-ef1434876186)
+
+### **SHAFT**
+
+![WhatsApp Image 2024-12-09 at 23 00 33_14879d85](https://github.com/user-attachments/assets/ade99f35-6887-4e1a-9db6-744a47d3884c)
+![WhatsApp Image 2024-12-09 at 22 59 15_58b2c53c](https://github.com/user-attachments/assets/3a699e03-728c-4222-a15f-f71dfbbb199e)
+
+### **BASE**
+![WhatsApp Image 2024-12-09 at 23 00 05_8a579c08](https://github.com/user-attachments/assets/f376cdbb-fa54-418d-a053-50e8e96386e0)
+![WhatsApp Image 2024-12-09 at 23 14 47_65bcaf7a](https://github.com/user-attachments/assets/bb4f1fca-852d-4915-94be-48a19ade709a)
+
 
 ![image](https://github.com/user-attachments/assets/57dc0652-0fe3-40c6-9245-eb22f6c2c7f4)
 
