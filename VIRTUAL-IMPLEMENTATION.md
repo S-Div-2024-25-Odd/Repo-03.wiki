@@ -25,7 +25,6 @@ Builds brands: A creative design concept could start building the confidence nee
 
 ## **3D ASSEMBLY**
 
-![WhatsApp Image 2024-12-09 at 23 00 08_ba36cbe0](https://github.com/user-attachments/assets/fe8ac846-da6f-473c-a8d8-a9d8a9f91ca5)
 ![WhatsApp Image 2024-12-09 at 23 00 11_5cbdd4c2](https://github.com/user-attachments/assets/131154b0-5c16-4135-9a17-c31baa11e3ca)
 
 ## **CAM**
