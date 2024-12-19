@@ -6,7 +6,7 @@ It guides the creative process-keeping designers and developers on a track to en
 Reduces risk: A good design concept can avoid dead ends and investing money in a project without a clear purpose.
 Builds brands: A creative design concept could start building the confidence needed to generate sales.
 
- ## **2D MODELLING**
+ ## **2D SKETCH**
 ![WhatsApp Image 2024-12-09 at 21 04 03_834cbddc](https://github.com/user-attachments/assets/93d0de94-8c2f-44a6-a764-e65a821e3c82)
 
 ![WhatsApp Image 2024-12-09 at 21 03 40_e9f4aad0](https://github.com/user-attachments/assets/287f05e0-245f-4303-9ca3-aa5ad634acd6)
@@ -44,7 +44,9 @@ Builds brands: A creative design concept could start building the confidence nee
 
 ### **BASE**
 ![WhatsApp Image 2024-12-09 at 23 00 05_8a579c08](https://github.com/user-attachments/assets/f376cdbb-fa54-418d-a053-50e8e96386e0)
-![WhatsApp Image 2024-12-09 at 23 14 47_65bcaf7a](https://github.com/user-attachments/assets/bb4f1fca-852d-4915-94be-48a19ade709a)
+
+![Screenshot 2024-12-19 150320](https://github.com/user-attachments/assets/99b10bbb-15df-4d91-9091-bb5e1a944d89)
+
 
 
 ![image](https://github.com/user-attachments/assets/57dc0652-0fe3-40c6-9245-eb22f6c2c7f4)
